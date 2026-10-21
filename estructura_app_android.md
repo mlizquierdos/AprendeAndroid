@@ -414,6 +414,8 @@ Al instalar la app, el sistema **lee el manifiesto**, registra sus componentes y
 
 ## 10. Practica
 
+Para trabajar componentes, intents, manifiesto y recursos, vas a crear un proyecto con dos actividades, pasar de una a otra con un intent explícito, abrir una web con uno implícito, añadir la traducción al gallego en values-gl y comprobar en el manifiesto qué ha generado Android Studio.
+
 Crea un proyecto nuevo con la plantilla **"Empty Views Activity"** y activa **View Binding**.
 
 1. **Explora el proyecto.** Localiza el manifiesto, `MainActivity.kt`, `activity_main.xml` y `strings.xml`. Cambia a la vista *Project* y encuentra la carpeta `src/main`.
