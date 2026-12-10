@@ -1,6 +1,6 @@
 # El ciclo de vida de las actividades
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 5.2
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -231,6 +231,8 @@ Android lo hace así para que la actividad pueda cargar **recursos distintos** s
 
 > 💡 Algunas vistas **sí conservan su contenido solas**: un `EditText` con `android:id` recupera el texto escrito, porque el framework guarda su estado automáticamente. Lo que **no** se guarda son **nuestras variables**, como `contador`.
 
+> ℹ️ **Novedad de Android 17 (API 37):** el sistema ya **no recrea** la actividad por defecto en algunos cambios de configuración que no obligan a redibujar toda la interfaz: conectar o quitar un teclado físico, cambios del sistema de navegación o de la pantalla táctil, y cambios del modo de color de la pantalla (gama de color amplia o HDR, que no es lo mismo que el tema oscuro). En esos casos la actividad sigue viva y recibe el aviso en `onConfigurationChanged()`. El **giro de pantalla, el idioma o el tema oscuro siguen recreando la actividad**, así que todo lo de este apartado sigue siendo válido.
+
 ---
 
 ## 7. Guardar y recuperar el estado: `onSaveInstanceState()`
@@ -308,7 +310,7 @@ En las **Opciones para desarrolladores** del emulador (*Ajustes → Sistema → 
 
 ---
 
-## 9. Practica
+## 9. Práctica
 
 1. Añade los `Log.d` de todos los callbacks a la app contador (apartado 4).
 2. Reproduce **cada situación** de la tabla del apartado 5 y anota en tu cuaderno la secuencia que muestra el Logcat. ¿Coincide con la tabla?
@@ -334,7 +336,7 @@ En las **Opciones para desarrolladores** del emulador (*Ajustes → Sistema → 
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 - [El ciclo de vida de una actividad](https://developer.android.com/guide/components/activities/activity-lifecycle?hl=es-419)
 - [Cambios de estado de una actividad](https://developer.android.com/guide/components/activities/state-changes?hl=es-419) · Qué ocurre en cada situación: cambios de configuración, multiventana, diálogos, botón Atrás…

@@ -1,6 +1,6 @@
 # Depuración y logs en Android
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 5.3
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -243,7 +243,7 @@ Haz **clic derecho** sobre el círculo rojo para configurarlo:
 
 ---
 
-## 7. Practica
+## 7. Práctica
 
 Trabaja sobre la app contador.
 
@@ -270,7 +270,7 @@ Trabaja sobre la app contador.
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 - [Escribir y ver registros con Logcat](https://developer.android.com/studio/debug/logcat?hl=es-419) · Ventana Logcat y sintaxis completa de las consultas.
 - [Clase `Log` (referencia)](https://developer.android.com/reference/android/util/Log)

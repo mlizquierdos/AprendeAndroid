@@ -1,6 +1,6 @@
 # Actividades: la clase `MainActivity` y su layout
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 5.1
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -350,7 +350,7 @@ Ejecuta la app, pulsa **Sumar** varias veces y después **gira el emulador** (bo
 
 ---
 
-## 6. Practica
+## 6. Práctica
 
 1. Reproduce la app contador y ejecútala en el emulador.
 2. Abre `activity_main.xml` en la vista **Design**. Selecciona el botón **Sumar** y observa sus restricciones en el panel **Attributes**.
@@ -374,7 +374,7 @@ Ejecuta la app, pulsa **Sumar** varias veces y después **gira el emulador** (bo
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 - [Introducción a las actividades](https://developer.android.com/guide/components/activities/intro-activities?hl=es-419)
 - [Diseños en vistas (Layouts)](https://developer.android.com/develop/ui/views/layout/declaring-layout?hl=es-419)

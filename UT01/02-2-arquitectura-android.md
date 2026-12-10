@@ -1,6 +1,6 @@
 # Arquitectura de la plataforma Android
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 2.2
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -97,7 +97,7 @@ Normalmente **no las llamamos directamente**: usamos las APIs Java/Kotlin del fr
 
 ### 4.2. Android Runtime (ART)
 
-**ART es el entorno que ejecuta el código de nuestras apps.** Desde Android 5.0 (API 21), cada app se ejecuta en su propio proceso con **su propia instancia de ART**.
+**ART es el entorno que ejecuta el código de nuestras apps.** Es el *runtime* de Android desde la versión 5.0 (API 21), y cada app se ejecuta en su propio proceso con **su propia instancia de ART**.
 
 #### Del código fuente al dispositivo
 
@@ -115,7 +115,7 @@ El formato **DEX** (*Dalvik Executable*) es un bytecode diseñado específicamen
 - **Recolector de basura (GC) optimizado**: menos pausas, apps más fluidas.
 - **Mejor soporte de depuración**: profiler, excepciones más detalladas, informes de fallos.
 
-> 📜 **Un poco de historia:** antes de Android 5.0 el runtime era **Dalvik**. ART lo sustituyó, aunque mantiene el formato DEX (de ahí su nombre).
+> 📜 **Un poco de historia:** antes de Android 5.0 el *runtime* era **Dalvik**. ART lo sustituyó, pero mantiene el formato de bytecode de Dalvik: por eso se sigue llamando DEX (*Dalvik Executable*).
 
 ART incluye además un conjunto de **librerías core** que proporcionan la mayor parte de la funcionalidad del lenguaje Java (colecciones, E/S, concurrencia…), que es lo que usa el framework.
 
@@ -175,7 +175,13 @@ La imagen hace el camino inverso hasta llegar a tu app. Fíjate en que **tu cód
 
 ---
 
-## 8. Practica: mira dentro de un APK
+## 8. No confundir: arquitectura de la plataforma vs. arquitectura de una app
+
+En la documentación también encontrarás **"arquitectura de apps"** (*app architecture*). Es otro tema: trata de **cómo organizar el código de nuestra app** (capa de interfaz, capa de datos, patrones como MVVM o Repository). Lo trabajaremos más adelante en el curso.
+
+---
+
+## 9. Práctica: mira dentro de un APK
 
 1. En Android Studio, compila cualquier proyecto (*Build → Build APK(s)*).
 2. Abre el APK con **Build → Analyze APK…** (*APK Analyzer*).
@@ -183,12 +189,6 @@ La imagen hace el camino inverso hasta llegar a tu app. Fíjate en que **tu cód
    - El fichero **`classes.dex`** → el bytecode DEX que ejecutará ART.
    - La carpeta **`res/`** y el fichero **`resources.arsc`** → los recursos que gestiona el Resource Manager.
    - El **`AndroidManifest.xml`** → la "ficha" de la app que lee el sistema.
-
----
-
-## 9. No confundir: arquitectura de la plataforma vs. arquitectura de una app
-
-En la documentación también encontrarás **"arquitectura de apps"** (*app architecture*). Es otro tema: trata de **cómo organizar el código de nuestra app** (capa de interfaz, capa de datos, patrones como MVVM o Repository). Lo trabajaremos más adelante en el curso.
 
 ---
 
@@ -204,7 +204,7 @@ En la documentación también encontrarás **"arquitectura de apps"** (*app arch
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 **Visión general**
 

@@ -1,6 +1,6 @@
 # El sistema de vistas de Android (Views + XML)
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 3.2
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -54,8 +54,8 @@ ConstraintLayout                 ← ViewGroup (raíz)
 Los layouts se guardan en la carpeta **`res/layout/`** del proyecto. Cada fichero tiene **un único elemento raíz** (un `View` o un `ViewGroup`) y dentro se van anidando los demás, de forma parecida a como se escribe HTML.
 
 ```xml
-<!-- res/layout/activity_main.xml -->
 <?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_main.xml -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -281,7 +281,7 @@ Lo primero, con honestidad: **Google recomienda Jetpack Compose para las apps nu
 
 ---
 
-## 9. Practica
+## 9. Práctica
 
 1. Crea un proyecto nuevo en Android Studio con la plantilla **"Empty Views Activity"**. La plantilla "Empty Activity" crea un proyecto con Compose.
 2. Activa **View Binding** en `build.gradle.kts` y sincroniza el proyecto.
@@ -303,7 +303,7 @@ Lo primero, con honestidad: **Google recomienda Jetpack Compose para las apps nu
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 **Sistema de vistas**
 

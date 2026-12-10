@@ -1,6 +1,6 @@
 # Estructura de una aplicación Android
 
-> **Unidad 1 · Tecnologías para aplicaciones en dispositivos móviles**
+> **UT01 · Tecnologías para aplicaciones en dispositivos móviles** · Punto 3.1
 > Módulo: Programación multimedia y dispositivos móviles (2º DAM)
 
 ## Objetivos
@@ -412,7 +412,7 @@ Al instalar la app, el sistema **lee el manifiesto**, registra sus componentes y
 
 ---
 
-## 10. Practica
+## 10. Práctica
 
 Para trabajar componentes, intents, manifiesto y recursos, vas a crear un proyecto con dos actividades, pasar de una a otra con un intent explícito, abrir una web con uno implícito, añadir la traducción al gallego en values-gl y comprobar en el manifiesto qué ha generado Android Studio.
 
@@ -442,7 +442,7 @@ Crea un proyecto nuevo con la plantilla **"Empty Views Activity"** y activa **Vi
 
 ---
 
-## 📚 Para saber más (documentación oficial)
+## 📚 Para saber más
 
 **Fundamentos**
 
