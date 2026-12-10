@@ -4,7 +4,7 @@ Repositorio de apuntes del módulo **Programación Multimedia y Dispositivos Mó
 
 ## UT01 · Análisis de tecnologías para aplicaciones en dispositivos móviles
 
-Unidad **introductoria** del módulo: del hardware de un dispositivo móvil a la primera aplicación nativa en Kotlin. Las unidades siguientes están en el repositorio **AprendeAndroid2**.
+Unidad **introductoria** del módulo: del hardware de un dispositivo móvil a la primera aplicación nativa en Kotlin. Las unidades siguientes están en el repositorio [**AprendeAndroid2**](https://github.com/mlizquierdos/AprendeAndroid2).
 
 ### Objetivos de aprendizaje
 
@@ -19,7 +19,7 @@ Unidad **introductoria** del módulo: del hardware de un dispositivo móvil a la
 
 | Punto | Contenido | Apuntes |
 |------|-----------|---------|
-| **1** | **Dispositivos móviles. Hardware y tecnologías de desarrollo** | Trabajado mediante una **tarea** (ver Moodle) |
+| **1** | **Dispositivos móviles. Hardware y tecnologías de desarrollo** | Trabajado mediante una **tarea** (en aula virtual) |
 | **2** | **El sistema operativo Android. Herramientas de desarrollo y gestión de dispositivos** | |
 | 2.1 | El sistema operativo Android: características y versiones | [02-1-el-sistema-operativo-android.md](UT01/02-1-el-sistema-operativo-android.md) |
 | 2.2 | Arquitectura de la plataforma Android · aplicaciones Android | [02-2-arquitectura-android.md](UT01/02-2-arquitectura-android.md) |
